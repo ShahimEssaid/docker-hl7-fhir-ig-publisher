@@ -506,6 +506,9 @@
     },
     "3.0.11": {
       "built": "failed Thu Dec 10 08:39:05 UTC 2026"
+    },
+    "3.0.12": {
+      "built": "failed Sat Dec 26 23:13:40 UTC 2026"
     }
   }
 }
